@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Assisted Development & Cloud Hosting Fundamentals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-deep-blue': '#0D0C22',
+                        'brand-dark-blue': '#1F1E3A',
+                        'brand-light-blue': '#3B3A54',
+                        'brand-purple': '#8A2BE2',
+                        'brand-pink': '#FF69B4',
+                        'brand-gold': '#FFD700',
+                        'brand-teal': '#00CED1',
+                    },
+                    animation: {
+                        'gradient-x': 'gradient-x 5s ease infinite',
+                        'fade-in-up': 'fade-in-up 1s ease-out',
+                    },
+                    keyframes: {
+                        'gradient-x': {
+                            '0%, 100%': { 'background-position': '0% 50%' },
+                            '50%': { 'background-position': '100% 50%' },
+                        },
+                        'fade-in-up': {
+                            '0%': {
+                                opacity: '0',
+                                transform: 'translateY(20px)',
+                            },
+                            '100%': {
+                                opacity: '1',
+                                transform: 'translateY(0)',
+                            },
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0D0C22;
+            color: #E0E0E0;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #8A2BE2, #FF69B4, #FFD700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+        }
+        .card {
+            background-color: #1F1E3A;
+            border-radius: 1rem;
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(138, 43, 226, 0.2), 0 10px 10px -5px rgba(138, 43, 226, 0.1);
+        }
+        .btn-primary {
+            background: linear-gradient(90deg, #8A2BE2, #FF69B4);
+            color: white;
+            font-weight: bold;
+            padding: 0.75rem 2rem;
+            border-radius: 0.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px -10px #8A2BE2;
+        }
+        .btn-glow {
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.8);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans">
+
+    <!-- Hero Section -->
+    <header class="text-center py-32 px-4 bg-brand-deep-blue relative overflow-hidden">
+        <div class="absolute inset-0 w-full h-full bg-gradient-to-r from-brand-purple via-brand-pink to-brand-gold opacity-20 animate-gradient-x"></div>
+        <div class="relative">
+            <h1 class="text-7xl font-extrabold mb-4 animate-fade-in-up text-white">
+                Stop Coding Alone. <br/> Start Building with an <span class="gradient-text">AI Teammate.</span>
+            </h1>
+            <p class="text-2xl mb-10 text-gray-300 max-w-3xl mx-auto animate-fade-in-up" style="animation-delay: 0.2s;">Master the tools and techniques to accelerate your development lifecycle.</p>
+            <a href="#register" class="btn-primary btn-glow text-xl inline-block animate-fade-in-up" style="animation-delay: 0.4s;">Reserve Your Seat</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-20 space-y-28">
+
+        <!-- Value Proposition Section -->
+        <section class="animate-fade-in-up">
+            <h2 class="text-4xl font-bold text-center mb-16">Why This Workshop is a <span class="gradient-text">Game-Changer</span></h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-lg text-gray-300 space-y-6">
+                    <p>The industry is shifting. It's no longer just about knowing the latest framework. The real leverage comes from skillfully prompting, integrating, and evaluating AI-driven solutions. This workshop is your hands-on guide to that new reality.</p>
+                    <p>We'll show you how to make AI a practical, everyday partner to write better code faster, automate tedious tasks, and solve complex infrastructure challenges.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-2xl font-bold mb-4 text-brand-gold">The AI Urgency</h3>
+                    <p class="text-lg text-gray-300">Developers adopting AI are seeing 20-40% faster coding cycles. Don't get left behind. This is your chance to get ahead of the curve and become an indispensable asset to your team.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agenda Section -->
+        <section class="animate-fade-in-up">
+            <h2 class="text-4xl font-bold text-center mb-16">What You’ll <span class="gradient-text">Master</span></h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="card text-center"><h3 class="font-bold text-lg">AI Challenge</h3></div>
+                <div class="card text-center"><h3 class="font-bold text-lg">Copilot Deep Dive</h3></div>
+                <div class="card text-center"><h3 class="font-bold text-lg">Prompting Mastery</h3></div>
+                <div class="card text-center"><h3 class="font-bold text-lg">Hosting Options</h3></div>
+                <div class="card text-center"><h3 class="font-bold text-lg">Integration Patterns</h3></div>
+                <div class="card text-center"><h3 class="font-bold text-lg">Debugging Mastery</h3></div>
+                <div class="card text-center"><h3 class="font-bold text-lg">Action Planning</h3></div>
+                <div class="card text-center"><h3 class="font-bold text-lg">Frontend AI Dev</h3></div>
+            </div>
+        </section>
+
+        <!-- Workshop Experience Section -->
+        <section class="animate-fade-in-up">
+            <h2 class="text-4xl font-bold text-center mb-16">The Workshop <span class="gradient-text">Experience</span></h2>
+            <p class="text-xl text-center mb-12 max-w-3xl mx-auto text-gray-300">This is not a passive lecture. You'll be coding, competing, and collaborating from the very first minute.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card">
+                    <h3 class="text-2xl font-bold mb-4 text-brand-pink">Hands-On Challenges</h3>
+                    <p>Peer coaching, prompt races, and our 'Debug Detective' competition will have you learning by doing.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-2xl font-bold mb-4 text-brand-teal">Live Tooling</h3>
+                    <p>Get your hands dirty with Copilot, Gemini CLI, Claude Code, Azure OpenAI, and Bedrock in real-world scenarios.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-2xl font-bold mb-4 text-brand-gold">Peer Learning</h3>
+                    <p>Our 'Code Review Carousel' and pair-programming sprints mean you learn from your peers' successes and struggles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who Should Attend Section -->
+        <section class="card animate-fade-in-up">
+            <h2 class="text-4xl font-bold text-center mb-8">Who Should <span class="gradient-text">Attend?</span></h2>
+            <div class="grid md:grid-cols-2 gap-8 text-lg text-gray-300">
+                <ul class="space-y-4">
+                    <li>✓ Developers curious about leveraging AI for a competitive edge.</li>
+                    <li>✓ Engineers aiming for a significant productivity boost.</li>
+                </ul>
+                <ul class="space-y-4">
+                    <li>✓ Programmers tired of repetitive debugging and boilerplate code.</li>
+                    <li>✓ Teams evaluating LLM hosting and integration strategies.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Takeaways Section -->
+        <section class="animate-fade-in-up">
+            <h2 class="text-4xl font-bold text-center mb-12">What You’ll <span class="gradient-text">Take Away</span></h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="card">Working AI-powered code snippets.</div>
+                <div class="card">Actionable prompting strategies.</div>
+                <div class="card">A framework for hosting decisions.</div>
+                <div class="card">Real-world integration examples.</div>
+                <div class="card">A personal AI adoption action plan.</div>
+                <div class="card">Confidence to lead AI adoption on your team.</div>
+            </div>
+        </section>
+
+        <!-- Logistics & CTA Section -->
+        <section id="register" class="text-center bg-brand-dark-blue rounded-2xl p-12 my-20 animate-fade-in-up border border-brand-purple/50">
+            <h2 class="text-5xl font-extrabold mb-4"><span class="gradient-text">Ready to Transform Your Workflow?</span></h2>
+            <p class="text-xl mb-8 text-gray-300">Seats are limited to ensure a high-impact, interactive experience. Reserve your spot now!</p>
+            <div class="text-2xl font-bold mb-8 text-brand-gold">
+                <p>Date: [Workshop Date]</p>
+                <p>Time: [Workshop Time]</p>
+                <p>Format: [Workshop Format]</p>
+            </div>
+            <a href="#register" class="btn-primary text-2xl inline-block">Register Now – Seats Are Limited</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 mt-16 border-t border-brand-light-blue/20">
+        <p class="text-gray-400">&copy; 2025 AI-Assisted Development Workshop. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
